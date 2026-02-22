@@ -17,13 +17,14 @@ export default function JobCard({ job, candidate }) {
     setMessage('');
 
     try {
-      const response = await fetch(`${import.meta.env.VITE_BASE_URL}`, {
+      const response = await fetch(`${import.meta.env.VITE_BASE_URL}/api/candidate/apply-to-job`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           uuid: candidate.uuid,
           jobId: job.id,
           candidateId: candidate.candidateId,
+          applicationId: candidate.applicationId,
           repoUrl: repoUrl.trim()
         })
       });

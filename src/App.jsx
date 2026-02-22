@@ -54,7 +54,7 @@ function App() {
   return (
     <div className="app-container">
       <header className="app-header">
-        <h1>Job Board</h1>
+        <h1>Lista de posiciones abiertas</h1>
         {candidate && (
           <div className="candidate-info">
             Hola, <strong>{candidate.firstName} {candidate.lastName}</strong>
